@@ -1,0 +1,20 @@
+const accountId= 12345
+let accountemail="shubhangi@google.com"
+var accountpassword = "11232";
+accountcity = "pune";
+
+
+//accountId = 868767;
+
+//console.log(accountId);
+accountemail="ss@uk.com";
+accountpassword="66666";
+
+accountcity={id:[1,2], name:"sss"};
+console.log(typeof(accountcity));
+
+console.table([accountId,accountemail, accountpassword, accountcity]);
+console.log(accountcity.name);
+console.log(accountcity.id[1]);
+
+// note: do nt use var because of block scope and function scope problem
